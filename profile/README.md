@@ -1,10 +1,6 @@
-# tiennm99dev
+# Tiên Thiếu Sắc
 
-> [!WARNING]
-> This organization holds early versions of my work. Projects here are still
-> in development and are not stable yet: they may change, break or disappear
-> without notice. Use them at your own risk.
+Dịch truyện mạng Trung Quốc sang tiếng Việt.
 
-Looking for something more reliable? Visit my profile,
-[tiennm99](https://github.com/tiennm99), where the stable projects live. You
-may find something handy there.
+Tiên Thiếu Sắc không còn đăng truyện trên trang web. Theo dõi truyện mới tại
+[fb.com/tienthieusac99](https://fb.com/tienthieusac99).
